@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_MYSPI),)
+CONFIGURED_APPS += $(APPDIR)/examples/myspi
+endif

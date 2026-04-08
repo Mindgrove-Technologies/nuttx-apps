@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_MYWDT),)
+CONFIGURED_APPS += $(APPDIR)/examples/mywdt
+endif

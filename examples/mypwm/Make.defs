@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_MYPWM),)
+CONFIGURED_APPS += $(APPDIR)/examples/mypwm
+endif

@@ -1,0 +1,19 @@
+config EXAMPLES_MYSPI
+    tristate "My spi"
+    default n
+
+if EXAMPLES_MYSPI
+
+config EXAMPLES_MYSPI_PROGNAME
+    string "Program name"
+    default "myspi"
+
+config EXAMPLES_MYSPI_PRIORITY
+    int "Task priority"
+    default 100
+
+config EXAMPLES_MYSPI_STACKSIZE
+    int "Stack size"
+    default DEFAULT_TASK_STACKSIZE
+
+endif

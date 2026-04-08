@@ -1,0 +1,19 @@
+config EXAMPLES_MYUART
+    tristate "uart_test"
+    default n
+
+if EXAMPLES_MYUART
+
+config EXAMPLES_MYUART_PROGNAME
+    string "Program name"
+    default "myuart"
+
+config EXAMPLES_MYUART_PRIORITY
+    int "Task priority"
+    default 100
+
+config EXAMPLES_MYUART_STACKSIZE
+    int "Stack size"
+    default DEFAULT_TASK_STACKSIZE
+
+endif

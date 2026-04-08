@@ -1,0 +1,19 @@
+config EXAMPLES_MYPWM
+    tristate "My PWM Application"
+    default n
+
+if EXAMPLES_MYPWM
+
+config EXAMPLES_MYPWM_PROGNAME
+    string "Program name"
+    default "mypwm"
+
+config EXAMPLES_MYPWM_PRIORITY
+    int "Task priority"
+    default 100
+
+config EXAMPLES_MYPWM_STACKSIZE
+    int "Stack size"
+    default DEFAULT_TASK_STACKSIZE
+
+endif

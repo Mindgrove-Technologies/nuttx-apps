@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_MYI2C),)
+CONFIGURED_APPS += $(APPDIR)/examples/myi2c
+endif

@@ -1,0 +1,19 @@
+config EXAMPLES_MYI2C
+    tristate "My I2C Application"
+    default n
+
+if EXAMPLES_MYI2C
+
+config EXAMPLES_MYI2C_PROGNAME
+    string "Program name"
+    default "myi2c"
+
+config EXAMPLES_MYI2C_PRIORITY
+    int "Task priority"
+    default 100
+
+config EXAMPLES_MYI2C_STACKSIZE
+    int "Stack size"
+    default DEFAULT_TASK_STACKSIZE
+
+endif

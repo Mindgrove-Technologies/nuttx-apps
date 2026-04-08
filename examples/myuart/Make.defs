@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_MYUART),)
+CONFIGURED_APPS += $(APPDIR)/examples/myuart
+endif
