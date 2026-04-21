@@ -1,0 +1,23 @@
+
+config EXAMPLES_GPIO_APPS
+    bool "GPIO Apps Example"
+    default n
+    ---help---
+        Enable GPIO interrupt example app.
+
+if EXAMPLES_GPIO_APPS
+
+config EXAMPLES_GPIO_APPS_PROGNAME
+    string "Program name"
+    default "gpio_apps"
+
+config EXAMPLES_GPIO_APPS_PRIORITY
+    int "Task priority"
+    default 100
+
+config EXAMPLES_GPIO_APPS_STACKSIZE
+    int "Stack size"
+    default 8192
+
+endif
+
