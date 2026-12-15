@@ -1,0 +1,3 @@
+ifneq ($(CONFIG_EXAMPLES_GPIO_APPS),)
+CONFIGURED_APPS += $(APPDIR)/examples/gpio_apps
+endif
